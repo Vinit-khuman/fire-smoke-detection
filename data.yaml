@@ -1,0 +1,6 @@
+train: merged/train/images
+val:   merged/valid/images
+test:  merged/test/images
+
+nc: 2
+names: ['fire', 'smoke']

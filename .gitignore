@@ -1,0 +1,45 @@
+# Dataset - too large for GitHub (upload to Roboflow/HuggingFace and link in README)
+train/
+valid/
+test/
+merged/
+
+# Base model weights (download from Ultralytics)
+yolo26n.pt
+
+# Videos / demo files
+*.mp4
+*.webm
+*.avi
+
+# YOLO training/inference output
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.zip
+*.tar.gz
+*.log
+
+# Claude Code
+.claude/
